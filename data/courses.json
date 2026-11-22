@@ -1,0 +1,26 @@
+{
+  "AI101": {
+    "title": "Artificial Intelligence",
+    "credits": 5,
+    "exam_date": "2026-12-15",
+    "deadlines": ["2026-12-10", "2026-12-15"]
+  },
+  "ML201": {
+    "title": "Machine Learning",
+    "credits": 6,
+    "exam_date": "2026-12-18",
+    "deadlines": ["2026-12-12", "2026-12-18"]
+  },
+  "DB301": {
+    "title": "Database Systems",
+    "credits": 5,
+    "exam_date": "2026-12-20",
+    "deadlines": ["2026-12-05", "2026-12-14", "2026-12-20"]
+  },
+  "SD401": {
+    "title": "System Design",
+    "credits": 4,
+    "exam_date": "2026-12-22",
+    "deadlines": ["2026-12-08", "2026-12-22"]
+  }
+}
