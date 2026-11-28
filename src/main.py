@@ -1,5 +1,7 @@
 import sys
-from llm_client import ask, LLMError
+
+from agent import run_agent
+from llm_client import LLMError
 
 
 def main():
@@ -8,7 +10,7 @@ def main():
         print('Usage: python src/main.py "your question"')
         return 1
     try:
-        print(ask(question))
+        print(run_agent(question))
     except LLMError as e:
         print(f"Error: {e}")
         return 1
