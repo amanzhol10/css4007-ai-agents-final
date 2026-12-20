@@ -1032,19 +1032,79 @@ The objective is to develop students who can design, implement, evaluate, and un
 
 
 
-
 ## Student Project: Course Deadlines Assistant
 
-An LLM agent (level C) that answers questions about courses, exam dates and deadlines using tools.
+Level C project for CSS 4007. An LLM agent that answers questions about university courses (title, credits, exam date, deadlines) and date arithmetic. The LLM decides which tool to call; the application validates the arguments, executes the tool and returns the real result to the model, which writes the final answer.
+
+### Architecture
+
+```
+User question -> run_agent -> LLM (question + tool schemas)
+   -> tool call (name + JSON arguments) -> argument validation
+   -> tool execution -> log entry -> tool result back to the LLM
+   -> final answer
+```
+
+- `src/main.py`: command-line entry point.
+- `src/agent.py`: agent loop, retries, limits and logging.
+- `src/tool_registry.py`: tool schemas, argument validation, safe execution.
+- `src/tools.py`: the tool functions and input validation.
+- `src/llm_client.py`: OpenAI client and basic request helper.
+- `src/evaluate.py`: runs example questions through the real model and checks tool selection.
+- `src/record_tests.py`: runs the test suite and saves the results.
+- `data/courses.json`: course data (mock data).
+- `tests/`: unit tests with a mocked LLM client.
+- `docs/`: tool-calling workflow, evaluation results and test results.
+
+### Tools
+
+| Tool | Argument | Purpose |
+|---|---|---|
+| get_course_info | course_id | Title, credits and exam date of a course |
+| list_deadlines | course_id | Deadlines of a course in chronological order |
+| days_until | target_date (YYYY-MM-DD) | Days from today to a date, negative if in the past |
+
+Details, the workflow and the error handling table are in `docs/tool-calling-workflow.md`.
 
 ### Setup
-1. Python 3.10+ is required.
-2. Create and activate a virtual environment: `python -m venv .venv`, then `.venv\Scripts\Activate.ps1`
+
+1. Python 3.10 or newer is required.
+2. Create and activate a virtual environment: `python -m venv .venv`, then `.venv\Scripts\Activate.ps1` (Windows PowerShell).
 3. Install dependencies: `python -m pip install -r requirements.txt`
-4. Copy `.env.example` to `.env` and set `LLM_API_KEY` and `LLM_MODEL` (gpt-6-luna).
+4. Copy `.env.example` to `.env` and set `LLM_API_KEY` and `LLM_MODEL` (the project uses `gpt-6-luna` through the OpenAI API). Never commit `.env`.
 
 ### Run
-`python src/main.py "your question"`
 
-### Status
-Week 11: the application sends a question to the LLM and prints the answer. API errors and missing configuration are reported as clear messages. Tools are planned for Week 13.
+```
+python src/main.py "When is the AI101 exam?"
+python src/main.py "How many days until the next deadline in ML201?"
+python src/main.py "How many credits does CS999 have?"
+```
+
+Every question, tool call with arguments and result, retry, error and answer is appended to `logs/tool_calls.jsonl` (the folder is ignored by Git).
+
+### Tests and evaluation
+
+- Run the unit tests: `python -m unittest discover -s tests`
+- Run the tests and save the results to `docs/test-results.md`: `python src/record_tests.py`
+- Evaluate tool selection with the real model and save the table to `docs/evaluation-results.md`: `python src/evaluate.py`
+
+The unit tests use a fake LLM client, so they need no API key and no network.
+
+### Reliability features
+
+- Argument validation against the tool schemas before any tool runs.
+- Tool errors are returned to the model as structured error results.
+- Automatic retries with growing delay for temporary connection and rate limit errors.
+- Limits: question length, tool calls per response and total steps.
+- API failures are reported as clear error messages.
+- `reasoning_effort` is set to `none` because the API does not allow function tools together with reasoning for the chosen model.
+
+### Limitations
+
+The data is a small mock data set, the agent has no authentication and no memory between questions, answers depend on the behavior of the model, and the evaluation covers a small set of example questions.
+
+### AI assistance statement
+
+I used an AI assistant (Claude by Anthropic, in chat) to plan the project, generate the first versions of the source code, tests and documentation, and to explain errors. I ran the code and the tests myself, fixed the problems that appeared (for example the `reasoning_effort` API error and missing dependencies) and I can explain the implementation. See `reports/final-report.md` for the full disclosure.
+
