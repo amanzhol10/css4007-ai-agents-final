@@ -8,11 +8,11 @@ Implemented the core project functions in src/tools.py: get_course_info, list_de
 
 - Commit hash: 85cb7b5
 - Description: Add course data and core tool functions with validation
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH1
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/85cb7b5
 
 - Commit hash: 7a42ab4
 - Description: Add unit tests for core tools
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH2
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/7a42ab4
 
 ## Current Functionality
 

@@ -8,15 +8,15 @@ Improved the reliability of the agent. Added automatic retries with growing dela
 
 - Commit hash: 8224239
 - Description: Add retries, request limits and error logging to the agent
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH1
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/8224239
 
 - Commit hash: 7325216
 - Description: Add evaluation script for tool selection
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH2
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/7325216
 
 - Commit hash: 3ec52ae
 - Description: Add reliability and evaluation tests
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH3
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/3ec52ae
 
 ## Current Functionality
 

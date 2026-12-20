@@ -8,15 +8,15 @@ Connected the three tools to the LLM. Created a tool registry (src/tool_registry
 
 - Commit hash: 71b3ab8
 - Description: Add tool registry with schemas and argument validation
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH1
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/71b3ab8
 
 - Commit hash: 7b1c23d
 - Description: Add agent loop with LLM tool selection and logging
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH2
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/7b1c23d
 
 - Commit hash: b2a81d9
 - Description: Add agent tests with mocked LLM client
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH3
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/b2a81d9
 
 ## Current Functionality
 

@@ -8,11 +8,11 @@ Set up the Python environment with a virtual environment and requirements.txt. I
 
 - Commit hash: 3468491
 - Description: Add first working LLM request with error handling
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH1
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/3468491
 
 - Commit hash: 0cda8e3
 - Description: Document setup and usage
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH2
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/0cda8e3
 
 ## Current Functionality
 

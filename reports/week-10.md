@@ -7,7 +7,7 @@ Forked the instructor repository to my account and cloned it locally. Chose leve
 
 - Commit hash: edb9af1
 - Description: Add project proposal (reports/proposal.md)
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/edb9af1
 
 ## Current Functionality
 

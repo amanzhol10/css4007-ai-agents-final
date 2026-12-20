@@ -8,7 +8,7 @@ No development was committed during the Week 14 reporting window (2026-11-30 to 
 
 - Commit hash: c12556d
 - Description: Document tool-calling workflow and error handling (committed on 2026-12-13, after the Week 14 window)
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH1
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/c12556d
 
 ## Current Functionality
 

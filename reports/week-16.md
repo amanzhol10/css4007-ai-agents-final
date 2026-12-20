@@ -8,11 +8,11 @@ Ran the full test suite and recorded the results in docs/test-results.md with a 
 
 - Commit hash: 5b5ee00
 - Description: Add test result recording script and recorded results
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH1
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/5b5ee00
 
 - Commit hash: 652eacd
 - Description: Record evaluation results with the real model
-- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/HASH2
+- Link: https://github.com/amanzhol10/css4007-ai-agents-final/commit/652eacd
 
 ## Current Functionality
 
