@@ -20,7 +20,10 @@ REASONING_EFFORT = "none"
 
 SYSTEM_PROMPT = (
     "You are an assistant that answers questions about university courses, exam dates and deadlines. "
-    "Always use the provided tools to get course data and to calculate the days remaining. "
+    "Always use the provided tools to get course data. "
+    "Use get_course_info for titles, credits and exam dates, and list_deadlines for deadlines. "
+    "Call days_until only when the user explicitly asks how many days remain until, or have passed since, a date. "
+    "Do not call days_until for questions that only ask for a date or a list of dates. "
     "Never guess or invent course data. "
     "If a tool returns an error, explain clearly to the user what went wrong. "
     "If the question is not about courses, exam dates or deadlines, say that you can only help with those topics. "
