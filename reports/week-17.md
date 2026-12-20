@@ -16,7 +16,7 @@ Finalized the documentation for submission: the README section with setup, run, 
 
 ## Current Functionality
 
-The final project is complete: the Course Deadlines Assistant with three LLM-selected tools, argument validation, error handling, retries, limits, logging, 49 automated tests and a recorded evaluation with the real model.
+The final project is complete: the Course Deadlines Assistant with three LLM-selected tools, argument validation, error handling, retries, limits, logging, 48 automated tests and a recorded evaluation with the real model.
 
 ## Problems Encountered
 

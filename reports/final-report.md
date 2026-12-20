@@ -47,7 +47,7 @@ Decisions:
 
 The unit test suite and its recorded output are in docs/test-results.md. The evaluation with the real model is in docs/evaluation-results.md.
 
-Summary: EVAL_SUMMARY
+Summary: The first evaluation with the real model passed 5 of 7 cases. In all seven cases the answers were correct, but in two cases (the exam date question and the deadlines question) the model made an unnecessary extra call to days_until, so the tools used did not match the expected tools. I restricted days_until in the system prompt to questions that explicitly ask how many days remain or have passed, and the second evaluation passed 7 of 7 cases. The initial results are kept in docs/evaluation-results-initial.md.
 
 Limitations: the data is a small mock data set; the evaluation has only a few example questions; the real model is not deterministic, so results can vary between runs; the agent has no authentication and no memory between questions; days_until uses the date of the computer that runs the program.
 

@@ -24,7 +24,7 @@ The first evaluation with the real model passed only 5 of 7 cases. The answers w
 
 ## Solutions
 
-I kept the first results in docs/evaluation-results-initial.md as evidence and restricted days_until in the system prompt to questions that explicitly ask how many days remain or have passed, then repeated the evaluation. For the test results I activated the virtual environment and ran the recording script again, and all 49 tests passed.
+I kept the first results in docs/evaluation-results-initial.md as evidence and restricted days_until in the system prompt to questions that explicitly ask how many days remain or have passed, then repeated the evaluation. For the test results I activated the virtual environment and ran the recording script again, and all 48 tests passed.
 
 ## What I Learned
 
